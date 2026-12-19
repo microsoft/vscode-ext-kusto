@@ -441,7 +441,7 @@
         "eslint-config-prettier": "^8.6.0",
         "eslint-plugin-prettier": "^4.2.1",
         "fork-ts-checker-webpack-plugin": "^7.2.13",
-        "glob": "^7.1.6",
+        "glob": "^14.0.6",
         "ify-loader": "^1.1.0",
         "install": "^0.13.0",
         "less": "^3.11.3",
